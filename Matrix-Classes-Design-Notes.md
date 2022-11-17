@@ -1,4 +1,5 @@
-# UML Class Diagrams of Matrix Classes
+UML Class Diagrams of Matrix Classes
+====================================
 
 * The indices in `mIJ` parameters for the `MatX(m00: float, m01: float, ...)` constructor should be mapped to appropriate column `i` and row `j` values of the `m` array.
 
