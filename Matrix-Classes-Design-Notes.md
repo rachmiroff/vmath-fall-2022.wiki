@@ -4,6 +4,8 @@
 
 * For `Mat4` the elements `m30`, `m31`, and `m32` should correspond to `x`, `y`, `z` translation values.
 
+## `Mat2` Class
+
 ```
 -----------------------------------------
 |                  Mat2                 |
@@ -17,11 +19,13 @@
 | + get(i: int, j: int): float          |
 | + transp(): Mat2                      |
 | + mul(other: Mat2): Mat2              |
-| + mul(other: Vec2): Mat2              |
+| + mul(other: Vec2): Vec2              |
 | + toString(): String                  |
 | + toArray(): float[]                  |
 -----------------------------------------
 ```
+
+## `Mat3` Class
 
 ```
 -----------------------------------------
@@ -36,11 +40,13 @@
 | + get(i: int, j: int): float          |
 | + transp(): Mat3                      |
 | + mul(other: Mat3): Mat3              |
-| + mul(other: Vec3): Mat3              |
+| + mul(other: Vec3): Vec3              |
 | + toString(): String                  |
 | + toArray(): float[]                  |
 -----------------------------------------
 ```
+
+## `Mat4` Class
 
 ```
 -----------------------------------------
@@ -55,7 +61,7 @@
 | + get(i: int, j: int): float          |
 | + transp(): Mat4                      |
 | + mul(other: Mat4): Mat4              |
-| + mul(other: Vec4): Mat4              |
+| + mul(other: Vec4): Vec4              |
 | + toString(): String                  |
 | + toArray(): float[]                  |
 -----------------------------------------
