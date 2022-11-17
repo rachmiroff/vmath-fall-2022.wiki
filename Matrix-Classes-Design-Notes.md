@@ -1,12 +1,6 @@
 UML Class Diagrams of Matrix Classes
 ====================================
 
-* The indices in `mIJ` parameters for the `MatX(m00: float, m01: float, ...)` constructor should be mapped to appropriate column `i` and row `j` values of the `m` array.
-
-* For `Mat4` the elements `m30`, `m31`, and `m32` should correspond to `x`, `y`, `z` translation values.
-
-## `Mat2` Class
-
 ```
 -----------------------------------------
 |                  Mat2                 |
@@ -26,8 +20,6 @@ UML Class Diagrams of Matrix Classes
 -----------------------------------------
 ```
 
-## `Mat3` Class
-
 ```
 -----------------------------------------
 |                  Mat3                 |
@@ -46,8 +38,6 @@ UML Class Diagrams of Matrix Classes
 | + toArray(): float[]                  |
 -----------------------------------------
 ```
-
-## `Mat4` Class
 
 ```
 -----------------------------------------
